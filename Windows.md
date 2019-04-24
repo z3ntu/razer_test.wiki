@@ -6,6 +6,10 @@ libdbus-1-3.dll
 libexpat-1.dll
 session.conf
 ```
+(short copy command:)
+```
+$ cp /usr/x86_64-w64-mingw32/bin/dbus-daemon.exe /usr/x86_64-w64-mingw32/bin/libdbus-1-3.dll /usr/x86_64-w64-mingw32/bin/libexpat-1.dll /usr/x86_64-w64-mingw32/share/dbus-1/session.conf .
+```
 Start:
 ```
 dbus-daemon.exe --config-file=.\session.conf
