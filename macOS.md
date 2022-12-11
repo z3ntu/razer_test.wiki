@@ -1,10 +1,18 @@
-This software is also available in a custom Homebrew tap: https://github.com/z3ntu/homebrew-openrazer
+This software is available in a custom Homebrew tap: https://github.com/z3ntu/homebrew-openrazer
+
+```
+brew install z3ntu/openrazer/razer_test
+```
 
 You have to make sure the dbus and razer_test services are being started:
 ```
 brew services start dbus
 brew services start razer_test
 ```
+
+You might need to allow razer_test operation in System Preferences -> Security & Privacy -> Privacy -> Input Monitoring -> razer_test
+
+---
 
 **The instructions below are useful when you want to compile it from source for development and testing.**
 
